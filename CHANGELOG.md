@@ -2,6 +2,24 @@
 
 <!-- towncrier release notes start -->
 
+<a name="release-0-3-7"></a>
+
+## 0.3.7 (2026-12-14)
+
+<a name="release-0-3-7-performance"></a>
+
+### Performance
+
+- Reduce Python 3.15 plugin import time and memory use by deferring unused imports
+  ([#81](https://github.com/gaborbernat/mdformat-hugo/pull/81)) by [@gaborbernat](https://github.com/gaborbernat).
+
+<a name="release-0-3-7-packaging"></a>
+
+### Packaging
+
+- Distribution packagers can set `PYTHON_SBOM_DISABLE=1` to build wheels without installing `python-sbom`
+  ([#96](https://github.com/gaborbernat/mdformat-hugo/pull/96)) by [@gaborbernat](https://github.com/gaborbernat).
+
 <a name="release-0-3-6"></a>
 
 ## 0.3.6 (2026-11-18)
